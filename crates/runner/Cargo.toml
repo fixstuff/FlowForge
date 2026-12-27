@@ -1,0 +1,9 @@
+[package]
+name = "ff-runner"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ff-engine = { path = "../engine" }
+ff-studio = { path = "../studio" }
+eframe.workspace = true

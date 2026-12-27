@@ -1,0 +1,11 @@
+[package]
+name = "ff-engine"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+mlua.workspace = true
+cpal.workspace = true
+serialport.workspace = true

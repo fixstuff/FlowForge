@@ -1,0 +1,39 @@
+{
+  "docsSidebar": [
+    {
+      "type": "doc",
+      "id": "intro",
+      "label": "Introduction"
+    },
+    {
+      "type": "doc",
+      "id": "audio-dsp",
+      "label": "Audio & Polyphonic DSP"
+    },
+    {
+      "type": "doc",
+      "id": "dsp-code",
+      "label": "48 kHz DSP Code VM"
+    },
+    {
+      "type": "doc",
+      "id": "lua-scripting",
+      "label": "Lua 5.4 Scripting & Vector UI"
+    },
+    {
+      "type": "doc",
+      "id": "api-mcp",
+      "label": "REST API, OpenAPI 3.1 & MCP"
+    },
+    {
+      "type": "doc",
+      "id": "controlforge-bridge",
+      "label": "ControlForge Bidirectional Bridge"
+    },
+    {
+      "type": "doc",
+      "id": "recording-export",
+      "label": "Recording, Playback & Standalone Export"
+    }
+  ]
+}

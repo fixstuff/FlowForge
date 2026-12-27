@@ -1,0 +1,59 @@
+FlowForge Non-Commercial Source-Available License v1.0
+Copyright (c) 2026 fixstuff. All rights reserved.
+
+1. Permitted Non-Commercial Use
+Permission is hereby granted, free of charge, to any individual or non-profit
+educational/research organization obtaining a copy of this software and
+associated documentation files ("FlowForge"), to use, copy, modify, build,
+and redistribute FlowForge solely for personal, hobbyist, academic, or other
+strictly Non-Commercial Purposes, subject to all conditions below.
+
+2. No Commercial Use ("No Commercial Free Rides")
+You may NOT use, copy, modify, merge, publish, distribute, sublicense, sell,
+bundle, or host FlowForge — in whole or in part, in source or binary form,
+including standalone executables, CLAP plugins, or VST3 plugins exported by
+FlowForge — for any Commercial Purpose without first obtaining a separate
+written commercial license from the Copyright Holder.
+
+"Commercial Purpose" includes, without limitation:
+  (a) selling or charging any fee, subscription, donation gate, or paywall for
+      FlowForge, a derivative work, or any binary/plugin exported using it;
+  (b) bundling, embedding, or integrating FlowForge or its exports into any
+      commercial product, hardware device, or paid software distribution;
+  (c) offering FlowForge or its capabilities as a paid, ad-supported, or
+      commercial hosted service / SaaS; or
+  (d) using FlowForge within a for-profit business or commercial production
+      operation to produce products or services for financial gain.
+
+3. Mandatory Name & Attribution Preservation
+You MUST preserve the name "FlowForge", the original copyright notice above,
+and this LICENSE file intact and clearly visible in:
+  (a) all copies and substantial portions of the source code;
+  (b) all compiled binaries, user interfaces, about/help screens, and exported
+      standalone applications or DAW plugins (CLAP / VST3); and
+  (c) any documentation, repository, or web page redistributing FlowForge or
+      any derivative work.
+
+You may NOT remove, obscure, alter, rebrand, or white-label the "FlowForge"
+name, nor misrepresent modified versions as official releases by the Copyright
+Holder. Modified redistributions must clearly state that they are modified
+versions of FlowForge (for example: "Based on FlowForge — Modified by <You>").
+
+4. No Relicensing
+Any redistribution of FlowForge or a derivative work for Non-Commercial
+Purposes must include this complete LICENSE file and remain governed by these
+exact terms. You may not impose additional permissions that weaken Sections 2
+or 3.
+
+5. Termination
+Any use or distribution in violation of this License automatically terminates
+your rights under this License.
+
+6. Disclaimer of Warranty & Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

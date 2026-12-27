@@ -1,0 +1,10 @@
+[package]
+name = "ff-studio"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ff-engine = { path = "../engine" }
+eframe.workspace = true
+egui.workspace = true
+rfd.workspace = true

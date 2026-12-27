@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="wireBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="wireGreen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="url(#bg)" stroke="#334155" stroke-width="3"/>
+  <!-- Dataflow Bezier wires -->
+  <path d="M 32 42 C 62 42, 62 64, 94 64" fill="none" stroke="url(#wireGreen)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 32 86 C 62 86, 62 64, 94 64" fill="none" stroke="url(#wireBlue)" stroke-width="6" stroke-linecap="round"/>
+  <!-- Live waveform glow across center -->
+  <path d="M 24 64 L 38 64 L 46 44 L 56 84 L 66 36 L 76 88 L 84 56 L 94 64 L 106 64" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+  <!-- Modular nodes / pins -->
+  <circle cx="30" cy="42" r="10" fill="#4ade80" stroke="#0f172a" stroke-width="3"/>
+  <circle cx="30" cy="86" r="10" fill="#f87171" stroke="#0f172a" stroke-width="3"/>
+  <circle cx="96" cy="64" r="12" fill="#38bdf8" stroke="#e0f2fe" stroke-width="3"/>
+</svg>

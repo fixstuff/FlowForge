@@ -1,0 +1,11 @@
+[package]
+name = "ff-plugin"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+ff-engine = { path = "../engine" }
+nih_plug = { git = "https://github.com/robbert-vdh/nih-plug.git" }
